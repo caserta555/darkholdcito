@@ -4,12 +4,35 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>El Darkholdcito</title>
+  <link rel="icon" href="assets/iconos/darkholdcito.ico" type="image/x-icon" />
+  <link rel="stylesheet" href="css/estilo.css" />
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
 </head>
 <body>
-  <main>
-    <h1>El Darkholdcito</h1>
-    <p>Grimorio de bolsillo en construcción.</p>
-    <p>Lo hizo un mago</p>
-  </main>
+  <div class="layout">
+    <aside id="sidebar" class="sidebar">
+      <div class="brand">
+        <div class="brand-logo">
+          <img src="assets/iconos/darkholdcito.png" alt="Logo El Darkholdcito" class="logo-img" />
+          <h1 class="titulo-web">DARKHOLDCITO</h1>
+        </div>
+        <button type="button" id="toggle-menu" class="toggle-menu" aria-label="Mostrar u ocultar menú" aria-expanded="false">
+          ☰
+        </button>
+      </div>
+
+      <nav id="menu-guias" class="menu-guias" aria-label="Secciones del catálogo">
+        Cargando menú...
+      </nav>
+    </aside>
+
+    <main class="main">
+      <article id="contenido" class="contenido">
+        <p>Cargando contenido...</p>
+      </article>
+    </main>
+  </div>
+
+  <script src="js/app.js"></script>
 </body>
 </html>

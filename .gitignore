@@ -1,0 +1,15 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Caché de Python y scripts
+__pycache__/
+*.py[cod]
+scripts/.cache_fandom/
+
+# Archivos temporales / editores
+*.swp
+*.swo
+.DS_Store
+Thumbs.db

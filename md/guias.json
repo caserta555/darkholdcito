@@ -1,0 +1,23 @@
+[
+  {
+    "seccion": "Marvel",
+    "icono": "assets/iconos/marvel.png",
+    "items": [
+      {
+        "id": "marvel-actualidad",
+        "titulo": "Actualidad",
+        "archivo": "md/marvel/actualidad.md"
+      }
+    ]
+  },
+  {
+    "seccion": "DC",
+    "icono": "assets/iconos/dc.png",
+    "items": []
+  },
+  {
+    "seccion": "Star Wars",
+    "icono": "assets/iconos/starwars.png",
+    "items": []
+  }
+]
